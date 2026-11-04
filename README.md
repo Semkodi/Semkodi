@@ -31,7 +31,7 @@
 
 | Projekt | Beschreibung | Tech Stack | Live Demo |
 | :--- | :--- | :--- | :--- |
-| **[versicherung](https://github.com/Semkodi/versicherung)** | Moderne Versicherungsplattform für Privatkunden, Beamte & Selbstständige. | `React` `TypeScript` `Vite` | [🔗 Live Demo](https://semkodi.github.io/versicherung/) |
+| **[versicherung](https://simply-switch.de/)** | Moderne Versicherungsplattform für Privatkunden, Beamte & Selbstständige. | `React` `TypeScript` `Vite` | [🔗 Live Demo](https://semkodi.github.io/versicherung/) |
 | **[Bepo](https://github.com/Semkodi/Bepo)** | Handwerker-Website & Leistungsübersicht für Fensterbau Meisterbetrieb. | `React` `Tailwind` `Framer Motion` | [🔗 Live Demo](https://semkodi.github.io/Bepo/) |
 | **[ibv](https://github.com/Semkodi/ibv)** | B2B Produktkatalog mit interaktivem Anfragekorb für Ferritkerne & Spulen. | `React` `TypeScript` `React Router` | [🔗 Live Demo](https://semkodi.github.io/ibv/) |
 
