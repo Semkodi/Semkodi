@@ -1,46 +1,68 @@
 # Hi, ich bin Semir 👋
 
 <p align="left">
-  <b>Angehender Fachinformatiker für Anwendungsentwicklung (FIAE)</b><br>
-  🎓 Voraussichtlicher Abschluss: <b>Februar 2027</b> | 📍 Region Hessen & Remote<br>
-  🎯 Fokus: Frontend & moderne Webtechnologien (React, TypeScript)
+  <b>Fullstack Software Engineer & Fachinformatiker für Anwendungsentwicklung (FIAE)</b><br>
+  🎓 IHK Koblenz (Abschluss 2026) | 📍 Hessen / Koblenz & Remote<br>
+  🎯 Fokus: Moderne Web-Architektur (React & TypeScript) & Enterprise Backends (Java 21, Spring Boot, PostgreSQL)
 </p>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-semirborogovac.de-007ACC?style=for-the-badge)](https://semirborogovac.de/)
-[![E-Mail](https://img.shields.io/badge/✉️_E--Mail-Kontaktieren-EA4335?style=for-the-badge)](mailto:borogovacsemir@gmail.com)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-semirborogovac.de-ff9a3c?style=for-the-badge&logo=google-chrome&logoColor=white)](https://semirborogovac.de/)
+[![Flagship](https://img.shields.io/badge/🚀_simply--switch.de-Live_Plattform-d4a373?style=for-the-badge)](https://simply-switch.de)
+[![E-Mail](https://img.shields.io/badge/✉️_E--Mail-Kontaktieren-27c93f?style=for-the-badge)](mailto:borogovacsemir@gmail.com)
+
+---
+
+### 💡 Über mich
+
+In meiner Umschulung zum **Fachinformatiker für Anwendungsentwicklung** vertiefe ich die Schnittstelle zwischen robusten Backend-Diensten und modernen, barrierefreien Web-Oberflächen:
+
+- 🧱 **Backend & Datenmodelle:** Saubere relationale Schemas in **PostgreSQL**, typisierte REST-Schnittstellen und Business-Logik in **Java 21 & Spring Boot 3**.
+- ⚛️ **Frontend & Interaktivität:** Responsive Single Page Applications in **React 18/19 & TypeScript**, animiert mit **Framer Motion** und 3D-Visualisierungen mit **Three.js**.
+- 🛠️ **Enterprise Integration:** Low-Code & Microflow-Architektur mit **Mendix Studio Pro**.
 
 ---
 
 ### 💻 Tech Stack & Werkzeuge
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+#### Frontend & UI
+![React](https://img.shields.io/badge/React_18%2F19-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js_3D-black?style=flat-square&logo=three.js&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+#### Backend, APIs & Datenbanken
+![Java](https://img.shields.io/badge/Java_21_LTS-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-59666C?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Mendix](https://img.shields.io/badge/Mendix_Studio_Pro-004B87?style=flat-square)
+
+#### Tooling & Qualität
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Aktuell im Fokus:** REST APIs · Node.js · React Native · Clean Code
+![Clean Code](https://img.shields.io/badge/Clean_Code_&_SOLID-27C93F?style=flat-square)
+![Responsive](https://img.shields.io/badge/Mobile--First_A11y-blueviolet?style=flat-square)
 
 ---
 
-### 🚀 Ausgewählte Projekte (Echte Kundenaufträge)
+### 🚀 Ausgewählte Projekte
 
-| Projekt | Beschreibung | Tech Stack | Live Demo |
+| Projekt | Beschreibung | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[versicherung](https://simply-switch.de/)** | Moderne Versicherungsplattform für Privatkunden, Beamte & Selbstständige. | `React` `TypeScript` `Vite` | [🔗 Live Demo](https://semkodi.github.io/versicherung/) |
-| **[Bepo](https://github.com/Semkodi/Bepo)** | Handwerker-Website & Leistungsübersicht für Fensterbau Meisterbetrieb. | `React` `Tailwind` `Framer Motion` | [🔗 Live Demo](https://semkodi.github.io/Bepo/) |
-| **[ibv](https://github.com/Semkodi/ibv)** | B2B Produktkatalog mit interaktivem Anfragekorb für Ferritkerne & Spulen. | `React` `TypeScript` `React Router` | [🔗 Live Demo](https://semkodi.github.io/ibv/) |
+| **[Portfolio](https://github.com/Semkodi/Portfolio)** | Interaktives Fullstack-Developer-Portfolio im Kontrollraum-Stil mit Three.js 3D-Engine, Audio-Feedback und Architektur-Blueprint. | `React 18` `TypeScript` `Three.js` `Tailwind` | [🌐 Live](https://semirborogovac.de) • [💻 Repo](https://github.com/Semkodi/Portfolio) |
+| **[simply switch](https://simply-switch.de)** | B2C Fintech- & Maklerplattform mit interaktivem 4-Schritte-Schadensmelder und Beleg-Upload. | `React` `TypeScript` `Tailwind` `Zustand` | [🔗 simply-switch.de](https://simply-switch.de) |
+| **[ibv](https://github.com/Semkodi/ibv)** | B2B Produktkatalog mit interaktivem Anfragekorb für Ferritkerne & Spulen (IBV Engelhardt). | `React 19` `TypeScript` `React Router 7` | [🔗 Demo](https://semkodi.github.io/ibv/) • [💻 Repo](https://github.com/Semkodi/ibv) |
+| **[Bepo](https://github.com/Semkodi/Bepo)** | Webauftritt & Anfrage-Engine für den Handwerks-Meisterbetrieb Giuseppe Milazzo (Fenster & Rollladen). | `React` `Tailwind` `Framer Motion` | [🔗 Demo](https://semkodi.github.io/Bepo/) • [💻 Repo](https://github.com/Semkodi/Bepo) |
 
 ---
 
-### 📬 Kontakt & Karrierestatus
+### 📬 Status & Kontakt
 
-- 💼 **Verfügbar ab:** 01.02.2027 (Junior Frontend / Software Developer)
-- 📍 **Standort:** Remote oder Hessen
-- 🌐 **Website:** [semirborogovac.de](https://semirborogovac.de/)
+- 💼 **Status:** Bereit für Junior / Fullstack Software Engineering Positionen (IHK Abschluss 2026)
+- 📍 **Standort:** Dornburg, Hessen // Koblenz / Frankfurt & Remote
+- 🌐 **Website:** [semirborogovac.de](https://semirborogovac.de)
 - ✉️ **E-Mail:** [borogovacsemir@gmail.com](mailto:borogovacsemir@gmail.com)
-  
