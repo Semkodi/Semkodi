@@ -2,7 +2,7 @@
 
 <p align="left">
   <b>Fullstack Software Engineer & Fachinformatiker für Anwendungsentwicklung (FIAE)</b><br>
-  🎓 IHK Koblenz (Abschluss 2026) | 📍 Hessen / Limburg an der Lahn & Remote<br>
+  🎓 IHK Koblenz (Abschluss Januar 2027) | 📍 Limburg an der Lahn (Hessen) & Remote<br>
   🎯 Fokus: Moderne Web-Architektur (React & TypeScript) & Enterprise Backends (Java 21, Spring Boot, PostgreSQL)
 </p>
 
@@ -12,17 +12,17 @@
 
 ---
 
-### 💡 Über mich
+### 👨‍💻 Über mich
 
-In meiner Umschulung zum **Fachinformatiker für Anwendungsentwicklung** vertiefe ich die Schnittstelle zwischen robusten Backend-Diensten und modernen, barrierefreien Web-Oberflächen:
+In meiner Ausbildung / Umschulung zum **Fachinformatiker für Anwendungsentwicklung (Abschluss Januar 2027)** vertiefe ich die Schnittstelle zwischen robusten Backend-Diensten und modernen, barrierefreien Web-Oberflächen:
 
 - 🧱 **Backend & Datenmodelle:** Saubere relationale Schemas in **PostgreSQL**, typisierte REST-Schnittstellen und Business-Logik in **Java 21 & Spring Boot 3**.
-- ⚛️ **Frontend & Interaktivität:** Responsive Single Page Applications in **React 18/19 & TypeScript**, animiert mit **Framer Motion** und 3D-Visualisierungen mit **Three.js**.
-- 🛠️ **Enterprise Integration:** Low-Code & Microflow-Architektur mit **Mendix Studio Pro**.
+- ⚡ **Frontend & Interaktivität:** Responsive Single Page Applications in **React 18/19 & TypeScript**, animiert mit **Framer Motion** und 3D-Visualisierungen mit **Three.js**.
+- 🏢 **Enterprise Integration:** Low-Code & Microflow-Architektur mit **Mendix Studio Pro**.
 
 ---
 
-### 💻 Tech Stack & Werkzeuge
+### 🛠️ Tech Stack & Werkzeuge
 
 #### Frontend & UI
 ![React](https://img.shields.io/badge/React_18%2F19-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -54,15 +54,15 @@ In meiner Umschulung zum **Fachinformatiker für Anwendungsentwicklung** vertief
 | Projekt | Beschreibung | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[Portfolio](https://github.com/Semkodi/Portfolio)** | Interaktives Fullstack-Developer-Portfolio im Kontrollraum-Stil mit Three.js 3D-Engine, Audio-Feedback und Architektur-Blueprint. | `React 18` `TypeScript` `Three.js` `Tailwind` | [🌐 Live](https://semirborogovac.de) • [💻 Repo](https://github.com/Semkodi/Portfolio) |
-| **[simply switch](https://simply-switch.de)** | B2C Fintech- & Maklerplattform mit interaktivem 4-Schritte-Schadensmelder und Beleg-Upload. | `React` `TypeScript` `Tailwind` `Zustand` | [🔗 simply-switch.de](https://simply-switch.de) |
-| **[ibv](https://github.com/Semkodi/ibv)** | B2B Produktkatalog mit interaktivem Anfragekorb für Ferritkerne & Spulen (IBV Engelhardt). | `React 19` `TypeScript` `React Router 7` | [🔗 Demo](https://semkodi.github.io/ibv/) • [💻 Repo](https://github.com/Semkodi/ibv) |
-| **[Bepo](https://github.com/Semkodi/Bepo)** | Webauftritt & Anfrage-Engine für den Handwerks-Meisterbetrieb Giuseppe Milazzo (Fenster & Rollladen). | `React` `Tailwind` `Framer Motion` | [🔗 Demo](https://semkodi.github.io/Bepo/) • [💻 Repo](https://github.com/Semkodi/Bepo) |
+| **[simply switch](https://simply-switch.de)** | B2C Fintech- & Maklerplattform mit interaktivem 4-Schritte-Schadensmelder und Beleg-Upload. | `React` `TypeScript` `Tailwind` `Zustand` | [🌐 simply-switch.de](https://simply-switch.de) • [💻 Repo](https://github.com/Semkodi/versicherung) |
+| **[ibv](https://github.com/Semkodi/ibv)** | B2B Produktkatalog mit interaktivem Anfragekorb für Ferritkerne & Spulen (IBV Engelhardt). | `React 19` `TypeScript` `React Router 7` | [🌐 Demo](https://semkodi.github.io/ibv/) • [💻 Repo](https://github.com/Semkodi/ibv) |
+| **[Bepo](https://github.com/Semkodi/Bepo)** | Webauftritt & Anfrage-Engine für den Handwerks-Meisterbetrieb Giuseppe Milazzo (Fenster & Rollladen). | `React` `Tailwind` `Framer Motion` | [🌐 Demo](https://semkodi.github.io/Bepo/) • [💻 Repo](https://github.com/Semkodi/Bepo) |
 
 ---
 
 ### 📬 Status & Kontakt
 
-- 💼 **Status:** Bereit für Junior / Fullstack Software Engineering Positionen (IHK Abschluss 2026)
-- 📍 **Standort:** Dornburg, Hessen // Koblenz / Frankfurt & Remote
+- 🎓 **Status:** Bereit für Junior / Fullstack Software Engineering Positionen (IHK Abschluss Januar 2027)
+- 📍 **Standort:** Limburg an der Lahn (Hessen) & Remote (Zuständige Kammer: IHK Koblenz)
 - 🌐 **Website:** [semirborogovac.de](https://semirborogovac.de)
 - ✉️ **E-Mail:** [borogovacsemir@gmail.com](mailto:borogovacsemir@gmail.com)
