@@ -2,7 +2,7 @@
 
 <p align="left">
   <b>Fullstack Software Engineer & Fachinformatiker für Anwendungsentwicklung (FIAE)</b><br>
-  🎓 IHK Koblenz (Abschluss 2026) | 📍 Hessen / Koblenz & Remote<br>
+  🎓 IHK Koblenz (Abschluss 2026) | 📍 Hessen / Limburg an der Lahn & Remote<br>
   🎯 Fokus: Moderne Web-Architektur (React & TypeScript) & Enterprise Backends (Java 21, Spring Boot, PostgreSQL)
 </p>
 
