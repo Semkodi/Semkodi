@@ -6,7 +6,7 @@
   🎯 Fokus: Moderne Web-Architektur (React & TypeScript) & Enterprise Backends (Java 21, Spring Boot, PostgreSQL)
 </p>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-semirborogovac.de-ff9a3c?style=for-the-badge&logo=google-chrome&logoColor=white)](https://semirborogovac.de/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-semkodi.github.io%2FPortfolio-ff9a3c?style=for-the-badge&logo=google-chrome&logoColor=white)](https://semkodi.github.io/Portfolio/)
 [![Flagship](https://img.shields.io/badge/🚀_simply--switch.de-Live_Plattform-d4a373?style=for-the-badge)](https://simply-switch.de)
 [![E-Mail](https://img.shields.io/badge/✉️_E--Mail-Kontaktieren-27c93f?style=for-the-badge)](mailto:borogovacsemir@gmail.com)
 
@@ -53,7 +53,7 @@ In meiner Ausbildung / Umschulung zum **Fachinformatiker für Anwendungsentwickl
 
 | Projekt | Beschreibung | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Portfolio](https://github.com/Semkodi/Portfolio)** | Interaktives Fullstack-Developer-Portfolio im Kontrollraum-Stil mit Three.js 3D-Engine, Audio-Feedback und Architektur-Blueprint. | `React 18` `TypeScript` `Three.js` `Tailwind` | [🌐 Live](https://semirborogovac.de) • [💻 Repo](https://github.com/Semkodi/Portfolio) |
+| **[Portfolio](https://github.com/Semkodi/Portfolio)** | Interaktives Fullstack-Developer-Portfolio im Kontrollraum-Stil mit Three.js 3D-Engine, Audio-Feedback und Architektur-Blueprint. | `React 18` `TypeScript` `Three.js` `Tailwind` | [🌐 Live](https://semkodi.github.io/Portfolio/) • [💻 Repo](https://github.com/Semkodi/Portfolio) |
 | **[simply switch](https://simply-switch.de)** | B2C Fintech- & Maklerplattform mit interaktivem 4-Schritte-Schadensmelder und Beleg-Upload. | `React` `TypeScript` `Tailwind` `Zustand` | [🌐 simply-switch.de](https://simply-switch.de) • [💻 Repo](https://github.com/Semkodi/versicherung) |
 | **[ibv](https://github.com/Semkodi/ibv)** | B2B Produktkatalog mit interaktivem Anfragekorb für Ferritkerne & Spulen (IBV Engelhardt). | `React 19` `TypeScript` `React Router 7` | [🌐 Demo](https://semkodi.github.io/ibv/) • [💻 Repo](https://github.com/Semkodi/ibv) |
 | **[Bepo](https://github.com/Semkodi/Bepo)** | Webauftritt & Anfrage-Engine für den Handwerks-Meisterbetrieb Giuseppe Milazzo (Fenster & Rollladen). | `React` `Tailwind` `Framer Motion` | [🌐 Demo](https://semkodi.github.io/Bepo/) • [💻 Repo](https://github.com/Semkodi/Bepo) |
@@ -64,5 +64,5 @@ In meiner Ausbildung / Umschulung zum **Fachinformatiker für Anwendungsentwickl
 
 - 🎓 **Status:** Bereit für Junior / Fullstack Software Engineering Positionen (IHK Abschluss Januar 2027)
 - 📍 **Standort:** Limburg an der Lahn (Hessen) & Remote (Zuständige Kammer: IHK Koblenz)
-- 🌐 **Website:** [semirborogovac.de](https://semirborogovac.de)
+- 🌐 **Website:** [semkodi.github.io/Portfolio](https://semkodi.github.io/Portfolio/)
 - ✉️ **E-Mail:** [borogovacsemir@gmail.com](mailto:borogovacsemir@gmail.com)
